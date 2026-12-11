@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noppasit's projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="main">
+    <h1>Noppasit's projects</h1>
+    <p id="count" class="sub" aria-live="polite">Loading projects…</p>
+    <label class="visually-hidden" for="search">Search projects</label>
+    <input id="search" type="search" placeholder="Search projects" autocomplete="off">
+    <p id="error" class="error" role="alert" hidden>
+      <span id="error-text"></span>
+      <button type="button" id="retry" class="retry">Retry</button>
+    </p>
+    <ul id="grid" class="grid" hidden></ul>
+    <p id="empty" class="empty" hidden>No projects match</p>
+    <footer>Updates itself from GitHub. Shows public repos tagged noppasit-hub.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
